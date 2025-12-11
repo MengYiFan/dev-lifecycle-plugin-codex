@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-vscodeBg text-vscodeText font-sans m-0 p-0;
+}
+
+#root {
+  @apply min-h-screen bg-gradient-to-b from-slate-900/10 to-slate-900/0;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-vscodeText font-semibold;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-vscodeBorder/40 bg-vscodePanel shadow-card p-5 transition hover:border-brand.primary/60 hover:shadow-lg;
+  }
+
+  .section-header {
+    @apply flex items-start justify-between gap-4;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-medium;
+  }
+
+  .pill-pending {
+    @apply bg-amber-100 text-amber-700;
+  }
+
+  .pill-done {
+    @apply bg-emerald-100 text-emerald-700;
+  }
+
+  .pill-locked {
+    @apply bg-slate-200 text-slate-600;
+  }
+
+  .muted {
+    @apply text-sm text-slate-400;
+  }
+
+  .field-label {
+    @apply text-sm font-medium text-slate-200 mb-1;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-vscodeBorder/60 bg-slate-900/30 px-3 py-2 text-sm text-vscodeText outline-none transition focus:border-brand.primary focus:ring-2 focus:ring-brand.ring;
+  }
+
+  .button {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand.primary px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-brand.ring disabled:cursor-not-allowed disabled:bg-slate-500;
+  }
+
+  .button-secondary {
+    @apply bg-transparent text-brand.primary border border-brand.primary hover:bg-brand.primary/10;
+  }
+
+  .button-ghost {
+    @apply bg-transparent text-slate-300 hover:bg-slate-700/40 border border-transparent;
+  }
+}
+
+@layer utilities {
+  .grid-auto {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "kl-dev-lifecycle",
+  "displayName": "KL Dev Lifecycle",
+  "description": "Manage KL development lifecycle with branch automation and webview UI",
+  "version": "0.0.1",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:klLifecycle.openPanel"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "klLifecycle.openPanel",
+        "title": "KL: Open Lifecycle"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "npm run build:ext && npm run build:webview",
+    "build:ext": "tsc -p ./tsconfig.json",
+    "build:webview": "npm --prefix webview-ui run build",
+    "watch": "tsc -w -p ./tsconfig.json",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.90.0",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.4.5",
+    "vsce": "^2.15.0",
+    "vscode-test": "^1.9.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0"
+  }
+}
