@@ -15,6 +15,7 @@ body {
 }
 
 @layer base {
+
   h1,
   h2,
   h3,
@@ -27,7 +28,7 @@ body {
 
 @layer components {
   .card {
-    @apply rounded-xl border border-vscodeBorder/40 bg-vscodePanel shadow-card p-5 transition hover:border-brand.primary/60 hover:shadow-lg;
+    @apply rounded-xl border border-vscodeBorder bg-vscodePanel shadow-card p-5 transition hover:border-brand-primary/60 hover:shadow-lg;
   }
 
   .section-header {
@@ -59,15 +60,15 @@ body {
   }
 
   .input {
-    @apply w-full rounded-lg border border-vscodeBorder/60 bg-slate-900/30 px-3 py-2 text-sm text-vscodeText outline-none transition focus:border-brand.primary focus:ring-2 focus:ring-brand.ring;
+    @apply w-full rounded-lg border border-vscodeBorder bg-slate-900/30 px-3 py-2 text-sm text-vscodeText outline-none transition focus:border-brand-primary focus:ring-2 focus:ring-brand-ring;
   }
 
   .button {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand.primary px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-brand.ring disabled:cursor-not-allowed disabled:bg-slate-500;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-primary px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-brand-ring disabled:cursor-not-allowed disabled:bg-slate-500;
   }
 
   .button-secondary {
-    @apply bg-transparent text-brand.primary border border-brand.primary hover:bg-brand.primary/10;
+    @apply bg-transparent text-brand-primary border border-brand-primary hover:bg-brand-primary/10;
   }
 
   .button-ghost {
